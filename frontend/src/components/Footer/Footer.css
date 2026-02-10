@@ -5,56 +5,109 @@
   flex-direction: column;
   align-items: center;
   gap: 20px;
-  padding: 20px 8vw;
-  padding-top: 80px;
-  margin-top: 100px;
+  padding: 48px 8vw 32px;
+  margin-top: 60px;
+  width: 100%;
 }
+
 .footer-content {
   width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
   display: grid;
   grid-template-columns: 2fr 1fr 1fr;
-  gap: 80px;
+  gap: 48px;
 }
+
+.footer-content-left img {
+  max-width: 140px;
+  height: auto;
+  display: block;
+}
+
+.footer-content-left p {
+  max-width: 320px;
+  line-height: 1.5;
+  font-size: 0.95rem;
+}
+
 .footer-content-left,
 .footer-content-center,
 .footer-content-right {
   display: flex;
   flex-direction: column;
   align-items: start;
-  gap: 20px;
+  gap: 16px;
 }
+
 .footer-content-left li,
 .footer-content-center li,
 .footer-content-right li {
   list-style: none;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
   cursor: pointer;
 }
 
 .footer-content-center h2,
 .footer-content-right h2 {
   color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
 }
 
-.footer-social-icons img{
-    width: 40px;
-    margin-right: 15px;
+.footer-social-icons {
+  display: flex;
+  gap: 12px;
 }
 
-.footer hr{
-    width: 100%;
-    height: 2px;
-    margin: 20px 0px;
-    background-color: gray;
-    border: none;
+.footer-social-icons img {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
 }
-@media (max-width:750px) {
-  .footer-content{
+
+.footer hr {
+  width: 100%;
+  max-width: 1100px;
+  height: 1px;
+  margin: 8px 0 16px;
+  background-color: rgba(255, 255, 255, 0.15);
+  border: none;
+}
+
+.footer-copyright {
+  text-align: center;
+  width: 100%;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+@media (max-width: 750px) {
+  .footer {
+    padding: 40px 6vw 24px;
+    margin-top: 48px;
+  }
+
+  .footer-content {
     display: flex;
     flex-direction: column;
-    gap: 35px;
+    gap: 32px;
+    align-items: center;
+    text-align: center;
   }
-  .footer-copyright{
+
+  .footer-content-left,
+  .footer-content-center,
+  .footer-content-right {
+    align-items: center;
+  }
+
+  .footer-content-left p {
+    max-width: 100%;
+    text-align: center;
+  }
+
+  .footer-copyright {
     text-align: center;
   }
 }

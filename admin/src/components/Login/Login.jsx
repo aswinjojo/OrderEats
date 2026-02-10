@@ -27,10 +27,10 @@ const Login = ({ url }) => {
         setAdmin(true);
         localStorage.setItem("token", response.data.token);
         localStorage.setItem("admin", true);
-        toast.success("Login Successfully");
+        toast.success("Signed in successfully");
         navigate("/add")
       }else{
-        toast.error("You are not an admin");
+        toast.error("Admin access only");
       }
     } else {
       toast.error(response.data.message);

@@ -5,12 +5,11 @@ const Header = () => {
   return (
     <div className="header">
       <div className="header-contents">
-        <h2>Order your favourite food here</h2>
+        <h2>Delicious meals, delivered to you</h2>
         <p>
-          Choose from a diverse menu featuring a detectable array of dishes
-          crafted with the finest ingredients and culinary expertise. Our
-          mission is to satisfy your cravings and elevate your dining
-          experience, one delicious meal at a time.
+          Browse our wide selection of dishes made with quality ingredients.
+          Whether you're in the mood for something light or hearty, we've got
+          you covered—fresh and fast, every time.
         </p>
         <button>View Menu</button>
       </div>

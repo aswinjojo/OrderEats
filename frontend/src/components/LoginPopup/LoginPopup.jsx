@@ -32,7 +32,7 @@ const LoginPopup = ({ setShowLogin }) => {
     if (response.data.success) {
       setToken(response.data.token);
       localStorage.setItem("token", response.data.token);
-      toast.success("Login Successfully")
+      toast.success("Signed in successfully")
       setShowLogin(false);
     }else{
       toast.error(response.data.message);
@@ -84,17 +84,17 @@ const LoginPopup = ({ setShowLogin }) => {
         </button>
         <div className="login-popup-condition">
           <input type="checkbox" required />
-          <p>By continuing, i agree to the terms of use & privacy policy.</p>
+          <p>By continuing, I agree to the terms of use and privacy policy.</p>
         </div>
         {currentState === "Login" ? (
           <p>
-            Create a new account?{" "}
-            <span onClick={() => setCurrentState("Sign Up")}>Click here</span>
+            Don't have an account?{" "}
+            <span onClick={() => setCurrentState("Sign Up")}>Sign up</span>
           </p>
         ) : (
           <p>
             Already have an account?{" "}
-            <span onClick={() => setCurrentState("Login")}>Login here</span>
+            <span onClick={() => setCurrentState("Login")}>Sign in</span>
           </p>
         )}
       </form>

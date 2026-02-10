@@ -41,7 +41,7 @@ const Orders = ({ url }) => {
   };
   useEffect(() => {
     if (!admin && !token) {
-      toast.error("Please Login First");
+      toast.error("Please sign in first");
       navigate("/");
     }
     fetchAllOrder();
@@ -87,7 +87,7 @@ const Orders = ({ url }) => {
               onChange={(event) => statusHandler(event, order._id)}
               value={order.status}
             >
-              <option value="Food Processing">Food Processing</option>
+              <option value="Preparing">Preparing</option>
               <option value="Out for delivery">Out for delivery</option>
               <option value="Delivered">Delivered</option>
             </select>

@@ -49,17 +49,17 @@ const PlaceOrder = () => {
       const {session_url}=response.data;
       window.location.replace(session_url);
     }else{
-      toast.error("Errors!")
+      toast.error("Something went wrong")
     }
   };
 
   useEffect(()=>{
     if(!token){
-      toast.error("Please Login first")
+      toast.error("Please sign in first")
       navigate("/cart")
     }
     else if(getTotalCartAmount()===0){
-      toast.error("Please Add Items to Cart");
+      toast.error("Add items to your cart first");
       navigate("/cart")
     }
   },[token])

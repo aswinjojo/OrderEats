@@ -1,130 +1,78 @@
-# TOMATO - Food Ordering Website
+# OrderEats
 
-This repository hosts the source code for TOMATO, a dynamic food ordering website built with the MERN Stack. It offers a user-friendly platform for seamless online food ordering.
+OrderEats is an online food ordering platform built with the MERN stack (MongoDB, Express, React, Node.js). Users can browse menus, add items to cart, and place orders with secure payment via Stripe.
 
-## Demo
+## Running the Project Locally
 
-- User Panel: [https://food-delivery-frontend-s2l9.onrender.com/](https://food-delivery-frontend-s2l9.onrender.com/)
-- Admin Panel: [https://food-delivery-admin-wrme.onrender.com/](https://food-delivery-admin-wrme.onrender.com/)
+### Prerequisites
+
+- Node.js
+- MongoDB (local or Atlas)
+- Stripe account (for payments)
+
+### Setup
+
+1. **Clone and enter the repo**
+
+   ```bash
+   git clone <your-repo-url>
+   cd Food-Delivery-main
+   ```
+
+2. **Backend**
+
+   ```bash
+   cd backend
+   npm install
+   ```
+
+   Create a `.env` in the `backend` folder with:
+
+   ```
+   JWT_SECRET=your_jwt_secret
+   SALT=your_bcrypt_salt
+   MONGO_URL=your_mongodb_connection_string
+   STRIPE_SECRET_KEY=your_stripe_secret_key
+   ```
+
+3. **Frontend (customer app)**
+
+   ```bash
+   cd frontend
+   npm install
+   ```
+
+   In `src/context/StoreContext.jsx`, set `url` to your backend base URL (e.g. `http://localhost:4000`).
+
+4. **Admin panel**
+
+   ```bash
+   cd admin
+   npm install
+   ```
+
+   In `src/App.jsx`, set `url` to your backend base URL.
+
+   In `backend/controllers/orderController.js`, set `frontend_url` to your frontend URL (e.g. `http://localhost:3000`) for payment redirects.
+
+### Run
+
+- Backend: from `backend`, run `nodemon server.js` or `npm run server`
+- Frontend: from `frontend`, run `npm start`
+- Admin: from `admin`, run `npm run dev`
 
 ## Features
 
-- User Panel
-- Admin Panel
-- JWT Authentication
-- Password Hashing with Bcrypt
-- Stripe Payment Integration
-- Login/Signup
-- Logout
-- Add to Cart
-- Place Order
-- Order Management
-- Products Management
-- Filter Food Products
-- Login/Signup
-- Authenticated APIs
-- REST APIs
-- Role-Based Identification
-- Beautiful Alerts
+- **Customer:** Browse menu, filter by category, add to cart, checkout with delivery details, Stripe payment, order history
+- **Admin:** Sign in, add/edit/remove food items, view and update order status
+- JWT auth, bcrypt password hashing, role-based access (user vs admin)
+- REST APIs, Multer for image uploads
 
-## Screenshots
-
-![Hero](https://i.ibb.co/59cwY75/food-hero.png)
-- Hero Section
-
-![Products](https://i.ibb.co/JnNQPyQ/food-products.png)
-- Products Section
-
-![Cart](https://i.ibb.co/t2LrQ8p/food-cart.png)
-- Cart Page
-
-![Login](https://i.ibb.co/s6PgwkZ/food-login.png)
-- Login Popup
-
-## Run Locally
-
-Clone the project
-
-```bash
-    git clone https://github.com/Mshandev/Food-Delivery
-```
-Go to the project directory
-
-```bash
-    cd Food-Delivery
-```
-Install dependencies (frontend)
-
-```bash
-    cd frontend
-    npm install
-```
-Install dependencies (admin)
-
-```bash
-    cd admin
-    npm install
-```
-Install dependencies (backend)
-
-```bash
-    cd backend
-    npm install
-```
-Setup Environment Vaiables
-
-```Make .env file in "backend" folder and store environment Variables
-  JWT_SECRET=YOUR_SECRET_TEXT
-  SALT=YOUR_SALT_VALUE
-  MONGO_URL=YOUR_DATABASE_URL
-  STRIPE_SECRET_KEY=YOUR_KEY
- ```
-
-Setup the Frontend and Backend URL
-   - App.jsx in Admin folder
-      const url = YOUR_BACKEND_URL
-     
-  - StoreContext.js in Frontend folder
-      const url = YOUR_BACKEND_URL
-
-  - orderController in Backend folder
-      const frontend_url = YOUR_FRONTEND_URL 
-
-Start the Backend server
-
-```bash
-    nodemon server.js
-```
-
-Start the Frontend server
-
-```bash
-    npm start
-```
-
-Start the Backend server
-
-```bash
-    npm start
-```
 ## Tech Stack
-* [React](https://reactjs.org/)
-* [Node.js](https://nodejs.org/en)
-* [Express.js](https://expressjs.com/)
-* [Mongodb](https://www.mongodb.com/)
-* [Stripe](https://stripe.com/)
-* [JWT-Authentication](https://jwt.io/introduction)
-* [Multer](https://www.npmjs.com/package/multer)
 
-## Deployment
+- **Frontend & Admin:** React, Vite, React Router, Axios, React Toastify
+- **Backend:** Node.js, Express, Mongoose, JWT, Stripe, Multer, Validator
 
-The application is deployed on Render.
+## License
 
-## Contributing
-
-Contributions are always welcome!
-Just raise an issue, and we will discuss it.
-
-## Feedback
-
-If you have any feedback, please reach out to me [here](https://www.linkedin.com/in/muhammad-shan-full-stack-developer/)
+ISC

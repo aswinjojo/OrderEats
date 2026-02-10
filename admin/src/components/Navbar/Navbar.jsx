@@ -13,7 +13,7 @@ const Navbar = () => {
     localStorage.removeItem("admin");
     setToken("");
     setAdmin(false);
-    toast.success("Logout Successfully")
+    toast.success("Signed out successfully")
     navigate("/");
   }
   return (

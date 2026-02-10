@@ -72,9 +72,9 @@ const Cart = () => {
         </div>
         <div className="cart-promocode">
           <div>
-            <p>If you have a promocode, Enter it here</p>
+            <p>Have a promo code? Enter it below.</p>
             <div className="cart-promocode-input">
-              <input type="text" placeholder="promo code" />
+              <input type="text" placeholder="Promo code" />
               <button>Submit</button>
             </div>
           </div>
